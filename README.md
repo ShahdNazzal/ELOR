@@ -21,3 +21,7 @@ npm run build && npm start
 - الخطوط محلية (fontsource) بدون طلبات خارجية.
 - المشهد ثلاثي الأبعاد يتوقف خارج الشاشة، ويحترم `prefers-reduced-motion`، وله بديل CSS إن لم يتوفر WebGL.
 "# ELOR" 
+
+
+
+https://elor-studio.elorweb.workers.dev/
