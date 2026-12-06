@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+/* ───────── Fonts (self-hosted via fontsource — no external requests) ───────── */
+@import "@fontsource/noto-naskh-arabic/arabic-500.css";
+@import "@fontsource/noto-naskh-arabic/arabic-600.css";
+@import "@fontsource/noto-naskh-arabic/arabic-700.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-300.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-500.css";
+@import "@fontsource/cormorant-garamond/latin-400.css";
+@import "@fontsource/cormorant-garamond/latin-500.css";
+@import "@fontsource/cormorant-garamond/latin-600.css";
+@import "@fontsource/cormorant-garamond/latin-400-italic.css";
+@import "@fontsource/cormorant-garamond/latin-500-italic.css";
+
+@import "@fontsource/aref-ruqaa-ink/400.css";
+@import "@fontsource/aref-ruqaa-ink/700.css";
+
+@theme {
+  --color-ivory: #f3efe7;
+  --color-ivory-deep: #e9e2d3;
+  --color-ivory-line: #d9d1bf;
+  --color-ink: #292820;
+  --color-ink-soft: #3a392e;
+  --color-ink-line: #4b4a3d;
+  --color-violet: #6b61a6;
+  --color-violet-deep: #51488a;
+  --color-violet-soft: #b7afdc;
+  --color-violet-mist: #dcd7ee;
+
+  --font-display: "Noto Naskh Arabic", "Cormorant Garamond", serif;
+  --font-body: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-latin: "Cormorant Garamond", "Noto Naskh Arabic", serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  color-scheme: light;
+  --pad-x: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+html {
+  background: var(--color-ivory);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.85;
+  font-size: 1.0625rem;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+::selection { background: var(--color-violet); color: var(--color-ivory); }
+
+/* Latin snippets inside Arabic text read better in the serif italic */
+.latin {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.latin-caps {
+  font-family: var(--font-latin);
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.num {
+  font-family: var(--font-latin);
+  font-feature-settings: "lnum" 1;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+
+
+
+/* ───────── Paper grain (very light) ───────── */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .16  0 0 0 0 .15  0 0 0 0 .12  0 0 0 .085 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.grain-dark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .95  0 0 0 0 .93  0 0 0 0 .88  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ───────── Focus (visible, brand-colored) ───────── */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-violet);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.on-dark :where(a, button, input, [tabindex]):focus-visible {
+  outline-color: var(--color-violet-soft);
+}
+
+/* ───────── Lenis ───────── */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+/* ───────── Buttons ───────── */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.95rem 1.9rem;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.2;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.5s var(--ease-out-expo), border-color 0.5s var(--ease-out-expo), transform 0.5s var(--ease-out-expo);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--btn-fill, var(--color-ink));
+  transform: translateY(101%);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  transition: transform 0.6s var(--ease-out-expo), border-radius 0.6s var(--ease-out-expo);
+}
+.btn:hover::before, .btn:focus-visible::before { transform: translateY(0); border-radius: 0; }
+.btn:active { transform: scale(0.98); }
+.btn-solid { background: var(--color-ink); color: var(--color-ivory); border-color: var(--color-ink); --btn-fill: var(--color-violet-deep); }
+.btn-solid:hover { border-color: var(--color-violet-deep); }
+.btn-ghost { color: var(--color-ink); --btn-fill: var(--color-ink); }
+.btn-ghost:hover, .btn-ghost:focus-visible { color: var(--color-ivory); }
+.btn-light { background: var(--color-ivory); color: var(--color-ink); border-color: var(--color-ivory); --btn-fill: var(--color-violet-soft); }
+.btn-light:hover { border-color: var(--color-violet-soft); }
+
+/* link with animated underline */
+.u-link { position: relative; text-decoration: none; }
+.u-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -0.15em;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s var(--ease-out-expo);
+}
+.u-link:hover::after, .u-link:focus-visible::after, .u-link[aria-current="true"]::after { transform: scaleX(1); transform-origin: left; }
+
+/* ───────── Marquee ───────── */
+@keyframes marquee { to { transform: translateX(50%); } }
+.marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+
+/* ───────── Equalizer bars (music) ───────── */
+@keyframes eq { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+
+/* ───────── Hairline utility ───────── */
+.hair { height: 1px; background: currentColor; opacity: 0.18; }
+
+/* ───────── Reduced motion ───────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-track { animation: none; }
+}
+
+/* ───────── Spinning badge ───────── */
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 28s linear infinite; }
+@keyframes sheen { 0% { transform: translateX(-120%) skewX(-18deg); } 100% { transform: translateX(260%) skewX(-18deg); } }
