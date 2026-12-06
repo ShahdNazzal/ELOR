@@ -23,6 +23,8 @@ export type Project = {
   year?: string;
 };
 
+
+
 export const projects: Project[] = [
   {
     id: "aurelia-cafe",
@@ -30,10 +32,20 @@ export const projects: Project[] = [
     category: "Business Website",
     description: "نموذج لموقع إلكتروني خاص بمشروع تجاري.",
     url: "https://aurelia-cafe-app.netlify.app/",
-    image: null, // ← ضع لقطة شاشة هنا: "/images/aurelia-cafe.jpg"
+    image: null,
     tags: ["Website", "Business", "Responsive"],
   },
+    {
+    id: "qusay-amal",
+    title: "زفاف قُصي وأمل",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://qusay-amal.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
 ];
+
 
 /** نص بطاقة "مشروع قادم" الظاهرة بعد آخر مشروع — عدّله أو احذف المصفوفة كاملة لإخفاء البطاقة */
 export const upcomingSlot = {
