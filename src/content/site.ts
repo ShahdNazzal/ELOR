@@ -20,7 +20,7 @@ export const site = {
 
   /** عن صاحب/ة الاستوديو — عدّل الاسم والنبذة */
   owner: {
-    name: "شهد", // ← اكتب اسمك
+    name: "فريق ELOR", // ← اكتب اسمك
     role: "Web Designer & Developer", // ← مسمّاك الوظيفي
     /** ضع صورتك في public/images/ ثم اكتب مسارها هنا، مثال: "/images/me.jpg". اتركها null لعرض الشعار. */
     photo: "/images/shahed.png",
@@ -52,7 +52,7 @@ export const site = {
 };
 
 export const nav = [
-  { id: "about", label: "من أنا؟" },
+  { id: "about", label: "مين إحنا ؟ " },
   { id: "services", label: "الخدمات" },
   { id: "portfolio", label: "Portfolio" },
   { id: "why", label: "لماذا ELOR؟" },

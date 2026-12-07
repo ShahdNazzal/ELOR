@@ -185,7 +185,7 @@ export function BrowserPreview() {
             <div className="relative flex h-1/3 items-center justify-between px-[5cqw]">
               <div>
                 <p className="latin text-[2.8cqw] text-violet-deep">Hello, I’m</p>
-                <p className="font-display text-[8.6cqw] font-bold leading-[1.35]">شهد</p>
+                <p className="font-display text-[8.6cqw] font-bold leading-[1.35]"> Your Name </p>
                 <p className="text-[3cqw] text-ink-soft">أعمال تحكي عنك.</p>
                 <span className="mt-[2.4cqw] inline-block rounded-full bg-ink px-[3.4cqw] py-[1.2cqw] text-[2.5cqw] text-ivory">شاهد الأعمال</span>
               </div>

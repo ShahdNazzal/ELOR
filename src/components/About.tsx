@@ -65,12 +65,12 @@ export function About() {
         {/* Copy */}
         <div className="lg:col-span-7 lg:ps-16">
           <SectionHead no="01" en="About">
-            <span id="about-title">من أنا؟</span>
+            <span id="about-title">مين إحنا ؟ </span>
           </SectionHead>
 
           <Reveal delay={0.12}>
             <p className="mt-10 flex flex-wrap items-baseline gap-x-4 text-[clamp(1.6rem,3vw,2.4rem)] font-semibold leading-[1.6]">
-              <span className="font-normal">أنا</span>
+              <span className="font-normal">إحنا</span>
 <span
   className="text-violet-deep"
   style={{
