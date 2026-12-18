@@ -47,6 +47,15 @@ export const projects: Project[] = [
     image: null,
     tags: ["Digital Invitation", "Wedding", "Responsive"],
   },
+  {
+  id: "ahmad-tala",
+  title: "زفاف أحمد وتالا",
+  category: "Digital Wedding Invitation",
+  description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+  url: "https://ahmad-tala.netlify.app/",
+  image: null,
+  tags: ["Digital Invitation", "Wedding", "Responsive"],
+},
     {
     id: "ali-esraa",
     title: "زفاف علي وإسراء",
