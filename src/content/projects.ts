@@ -25,6 +25,8 @@ export type Project = {
 
 
 
+
+
 export const projects: Project[] = [
   {
     id: "aurelia-cafe",
@@ -35,7 +37,58 @@ export const projects: Project[] = [
     image: null,
     tags: ["Website", "Business", "Responsive"],
   },
+ 
+  {
+    id: "mohammad-aya",
+    title: "زفاف محمد وآية",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://mohammad-aya.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
     {
+    id: "ali-esraa",
+    title: "زفاف علي وإسراء",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://ali-esraa.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
+
+    {
+    id: "rami-noor",
+    title: "زفاف رامي ونور",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://rami-noor.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
+  
+ 
+  {
+    id: "osama-layan",
+    title: "زفاف أسامة وليان",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://osama-layan.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
+
+  {
+    id: "ziad-doaa",
+    title: "زفاف زياد ودعاء",
+    category: "Digital Wedding Invitation",
+    description: "دعوة زفاف إلكترونية بتصميم أنيق وتفاصيل تفاعلية.",
+    url: "https://ziad-doaa.netlify.app/",
+    image: null,
+    tags: ["Digital Invitation", "Wedding", "Responsive"],
+  },
+  
+   {
     id: "qusay-amal",
     title: "زفاف قُصي وأمل",
     category: "Digital Wedding Invitation",
@@ -45,7 +98,6 @@ export const projects: Project[] = [
     tags: ["Digital Invitation", "Wedding", "Responsive"],
   },
 ];
-
 
 /** نص بطاقة "مشروع قادم" الظاهرة بعد آخر مشروع — عدّله أو احذف المصفوفة كاملة لإخفاء البطاقة */
 export const upcomingSlot = {
